@@ -1,0 +1,14 @@
+# Course-provided data, not mine to share
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.Rproj.user/
+.RData
+.Rhistory
